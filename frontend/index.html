@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TaskFlow — Mini Task Manager</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main><header><span class="eyebrow">YOUR DAILY WORKSPACE</span><h1>Task<span>Flow.</span></h1><p>Make a plan. Get things done.</p></header>
+<section class="stats" aria-label="Task statistics"><div><span>Total tasks</span><strong id="total">0</strong></div><div><span>Pending</span><strong id="pending">0</strong></div><div><span>Completed</span><strong id="completed">0</strong></div></section>
+<section class="panel"><h2>My tasks</h2><form id="task-form"><input id="title" aria-label="New task" maxlength="120" placeholder="What do you need to do?" required autocomplete="off"><button type="submit">+ Add task</button></form>
+<p id="error" role="alert" hidden></p><div class="filters" aria-label="Filter tasks"><button class="active" data-filter="all" aria-pressed="true">All</button><button data-filter="pending" aria-pressed="false">Pending</button><button data-filter="completed" aria-pressed="false">Completed</button></div><ul id="tasks"></ul><p id="empty" class="empty">No tasks yet. Add your first task!</p></section><footer>Mini full-stack project · HTML, CSS, JavaScript & Node.js</footer></main></body></html>
