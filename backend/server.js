@@ -52,4 +52,6 @@ const server = http.createServer(async (req, res) => {
   }
 });
 const port = process.env.PORT || 5000;
-server.listen(port, '127.0.0.1', () => console.log(`Task Manager: http://localhost:${port}`));
+server.listen(port, '0.0.0.0', () => {
+    console.log(`Server running on port ${port}`);
+});
